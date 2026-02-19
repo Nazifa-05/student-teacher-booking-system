@@ -1,0 +1,122 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  min-height: 100vh;
+  padding: 40px;
+  color: #333;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===== HEADER ===== */
+h1 {
+  margin-bottom: 20px;
+  color: #4e73df;
+}
+
+/* ===== LOGOUT BUTTON ===== */
+.logout-btn {
+  background: #e74a3b;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  float: right;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #1cc88a;
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #4e73df;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #2e59d9;
+}
+
+/* ===== TEACHER CARD ===== */
+.teacher-card {
+  background: #f8f9fc;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 5px solid #4e73df;
+  transition: 0.3s;
+}
+
+.teacher-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.teacher-card h3 {
+  margin-bottom: 5px;
+}
+
+.teacher-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== BOOK BUTTON ===== */
+.book-btn {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 5px;
+  background: #1cc88a;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background: #17a673;
+}

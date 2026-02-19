@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4e73df, #1cc88a);
+  padding: 30px;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.logout-btn {
+  background: #e74a3b;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.appointments-section {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.appointment-card {
+  background: #f8f9fc;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+}
+
+.appointment-card p {
+  margin: 5px 0;
+}
+
+button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+button:first-of-type {
+  background: #1cc88a;
+  color: white;
+}
+
+button:last-of-type {
+  background: #e74a3b;
+  color: white;
+}

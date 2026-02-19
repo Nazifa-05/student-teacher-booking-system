@@ -1,0 +1,47 @@
+body {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.navbar {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.container {
+  margin-top: 40px;
+}
+
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+input.form-control {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn-success {
+  border-radius: 8px;
+}
+
+.card-body small {
+  color: #6c757d;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: 0.3s ease;
+}
